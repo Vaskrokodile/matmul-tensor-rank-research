@@ -5,6 +5,8 @@
 
 > **Frontier-status warning.** Several important 2026 results are very recent preprints and/or machine-checked Lean developments rather than long-settled peer-reviewed literature. Lean checking is strong evidence for the formal statement, but it does not by itself establish novelty, community acceptance, or correctness of informal prose around the proof. Treat the status below as the current frontier, not as immutable truth.
 
+**Dataset execution plan:** see [`DATASET_PLAN.md`](DATASET_PLAN.md) for the concrete data schemas, generation pipeline, splitting rules, validation harness, curriculum, and implementation milestones.
+
 ---
 
 ## 1. Why this problem is cool
