@@ -1,0 +1,12 @@
+# Large downloaded datasets and generated experiment artifacts
+data/*
+!data/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+
+# Python/local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
